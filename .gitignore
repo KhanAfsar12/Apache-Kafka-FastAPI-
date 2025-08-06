@@ -1,0 +1,5 @@
+env/
+fastapi-consumer/__pycache__/
+fastapi-consumer/venv/
+fastapi-producer/env/
+fastapi-producer/__pycache__/
